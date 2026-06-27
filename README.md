@@ -54,19 +54,9 @@ monte_carlo.exe
 
 EXAMPLE TERMINAL OUTPUT
 
-Upon execution, the engine rapidly calculates 2.5 million daily price points (10,000 paths * 252 days) in milliseconds and outputs a professional terminal dashboard:
+Upon execution, the engine rapidly calculates 2.5 million daily price points (10,000 paths * 252 days) in milliseconds and outputs a professional terminal dashboard.
 
-=========================================
-   MONTE CARLO SIMULATION COMPLETE       
-=========================================
-Futures Simulated:  10000
-Trading Days:       252
-Starting Price:     $271.01
------------------------------------------
-Expected End Price: $293.45
-Win Probability:    61.34%
-=========================================
-
+(Please see the attached image/file in this repository for a screenshot of the actual terminal output!)
 
 TECHNICAL CONCEPTS DEMONSTRATED
 
