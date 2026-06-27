@@ -43,8 +43,6 @@ To compile using GCC/MinGW:
 g++ monte_carlo.cpp -o monte_carlo -O3
 
 
-(Note: The -O3 flag is highly recommended to enable maximum compiler optimization for the nested simulation loops).
-
 To run the executable:
 
 # On Windows
